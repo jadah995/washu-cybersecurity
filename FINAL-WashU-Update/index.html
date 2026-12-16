@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the WashU Master of Science in Cybersecurity Engineering. An unofficial student redesign.">
+<title>MS in Cybersecurity Engineering | WashU student redesign</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reading-line" aria-hidden="true"></div>
+<header class="site-header">
+  <a class="brand" href="https://engineering.washu.edu/"><img src="assets/mckelvey-logo.png" alt="WashU McKelvey Engineering"></a>
+  <a class="department" href="https://cse.washu.edu/">Computer Science &amp; Engineering</a>
+  <a class="solid apply" href="https://gradadmit.wustl.edu/">Apply now</a>
+</header>
+<div class="context"><span><a href="https://cse.washu.edu/">Computer Science &amp; Engineering</a> / <a href="https://cse.washu.edu/academics/graduate/">Graduate programs</a></span><span>Student redesign · Unofficial</span></div>
+<nav class="section-nav" aria-label="On this page">
+  <a href="#overview" class="current">Overview</a><a href="#curriculum">Curriculum</a><a href="#pathways">Careers</a><a href="#funding">Tuition &amp; funding</a><a href="#student-life">Student life</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a>
+</nav>
+<main id="main">
+<section class="hero" id="overview">
+  <div class="hero-copy">
+    <div class="overline">Master of Science <span>·</span> Graduate engineering</div>
+    <h1>Cybersecurity<br><span>Engineering</span></h1>
+    <p>In a world built on connected systems, learn to design technology people can trust.</p>
+    <div class="hero-actions"><a class="solid" href="#curriculum">Explore the curriculum</a><a class="hero-outline" href="https://gradadmit.wustl.edu/register/Web-Inquiry?utm_campaign=Fall2026&amp;utm_term=CSE&amp;utm_source=MS_Cybersecurity">Request information</a></div>
+  </div>
+  <figure class="hero-photo photo"><img src="assets/cybersecurity.jpg" alt="WashU students collaborating with laptops around a classroom table"><figcaption>Computer Science &amp; Engineering · WashU photography</figcaption></figure>
+  
+</section>
+<div class="facts" aria-label="Program facts">
+  <div><span class="fact-value">30 <small>units</small></span><span>Master's degree</span></div>
+  <div><span class="fact-value">6 + 18 + 6</span><span>Core / electives / capstone</span></div>
+  <div><span class="fact-value">Mar 1</span><span>Fall application deadline</span></div>
+  <div><span class="fact-value">Oct 1</span><span>Spring application deadline</span></div>
+</div>
+
+<section class="intro section-wrap">
+  <div><div class="section-label">The program</div><h2>Go beyond<br>detecting threats.</h2></div>
+  <div class="intro-text"><p>Learn to design systems with security built in. WashU's program connects technical foundations with advanced work in privacy, networks, software, cryptography and AI security.</p><p>Students should enter with introductory computing and data structures preparation, or meet these requirements at the start of the program.</p><a class="text-link" href="#admissions">Check prerequisites</a></div>
+</section>
+<section class="visual-story" aria-label="Explore WashU's campus">
+ <div class="story-picture photo"><img id="campus-gallery-image" src="assets/brookings.jpg" alt="Historic Brookings Hall on Washington University's Danforth Campus at sunset"><figcaption id="campus-gallery-caption">Brookings Hall · Danforth Campus</figcaption></div>
+ <div class="story-description"><div class="section-label">Study in St. Louis</div><h2 id="campus-gallery-title">A campus built for discovery.</h2><p id="campus-gallery-text">The Danforth Campus brings together disciplines, research, and a university community in St. Louis.</p>
+ <div class="gallery-controls"><button type="button" id="campus-prev" aria-label="Previous campus photograph">Previous</button><span id="campus-gallery-count" aria-live="polite">1 of 3</span><button type="button" id="campus-next" aria-label="Next campus photograph">Next</button></div><a class="text-link story-link" href="#student-life">Explore student life</a></div>
+</section>
+<section class="curriculum section-wrap" id="curriculum">
+  <div class="section-label">Academic experience</div>
+  <div class="heading-row"><h2>Build your degree.</h2><p>Explore the required courses and select six electives to create a sample 30-unit plan.</p></div>
+  <div class="program-map" aria-label="Degree structure">
+    <div><span>Foundation</span><strong>6 units</strong><p>Two core courses</p></div><div class="elective"><span>Program electives</span><strong>18 units</strong><p>Six program electives</p></div><div><span>Capstone</span><strong>6 units</strong><p>Project or thesis</p></div>
+  </div>
+  <div class="planner-grid">
+    <div class="course-area">
+      <h3>Required foundation</h3>
+      <div class="course required"><span class="course-code">CSE 4303</span><span>Introduction to Computer Security</span><small>3 units</small></div>
+      <div class="course required"><span class="course-code">CSE 5203</span><span>Systems Security</span><small>3 units</small></div>
+      <div class="course-title"><h3>Explore the electives</h3><span>Choose six</span></div>
+      <div class="filters" aria-label="Filter elective courses"><button data-filter="all" aria-pressed="true">All</button><button data-filter="privacy" aria-pressed="false">Privacy &amp; security</button><button data-filter="systems" aria-pressed="false">Systems</button><button data-filter="networks" aria-pressed="false">Networks</button><button data-filter="ai" aria-pressed="false">AI</button></div>
+      <div id="course-list"></div>
+      <noscript><p>Enable JavaScript to use the elective planner. Read the <a href="https://cse.washu.edu/academics/graduate/MS-in-Cybersecurity-Engineering.html"> official course list</a>.</p></noscript>
+    </div>
+    <aside class="plan" aria-label="Your selected degree plan">
+      <div class="section-label">Your sample plan</div>
+      <div class="plan-overview"><div class="plan-count"><strong id="credit-total">12</strong><span>/ 30 units</span></div><div class="plan-ring" id="plan-ring" role="img" aria-label="12 of 30 planned units"><div><strong id="plan-percent">40%</strong><small>planned</small></div></div></div>
+      <div class="unit-meter" id="unit-meter" aria-hidden="true"></div>
+      <div class="plan-key"><span><i></i> Required + capstone</span><span><i></i> Electives</span></div>
+      <div id="plan-status" role="status">Choose six courses to complete your sample plan.</div>
+      <ol id="selected-list"></ol>
+      <div class="plan-actions"><button id="reset" class="ghost">Reset</button><button id="export" class="solid">Download plan</button></div>
+      <p class="muted">Planning tool only. Confirm course availability and approval with your adviser.</p>
+    </aside>
+  </div>
+  <div class="capstone">
+    <div><div class="section-label">Culminating experience · CSE 7998</div><h3>Project or thesis?</h3><p>Both paths require six units and a successful defense.</p></div>
+    <div>
+      <details open><summary>Master's project</summary><p>Complete and defend a six-unit master's project. The credit is awarded toward the degree after a successful defense.</p></details>
+      <details><summary>Master's thesis</summary><p>Conduct and defend a thesis. The six capstone units are normally spread across two semesters.</p></details>
+      <details><summary>Academic policies</summary><p>Maintain a program GPA of 2.70 or higher. The other 24 units must be graded C− or above; independent study and courses designated N cannot count. Course substitutions require departmental approval.</p></details>
+      <a class="text-link" href="https://cse.washu.edu/documents/CSE-Department-Masters-Program-Handbook.pdf">Master's program handbook</a>
+    </div>
+  </div>
+</section>
+<section class="pathways" id="pathways">
+  <figure class="photo pathway-photo"><img loading="lazy" src="assets/engineering-about.jpg" alt="WashU engineering instructor speaking to students in an outdoor class"><figcaption>Engineering instruction · WashU photography</figcaption></figure>
+  <div class="pathway-copy"><div class="section-label">Explore your interests</div><h2>What do you want to protect?</h2><p>Select an interest to see examples of relevant courses and possible career directions.</p>
+    <div class="interest-buttons" role="group" aria-label="Career interests">
+      <button data-interest="analyst" aria-pressed="true">Investigate threats</button><button data-interest="engineer" aria-pressed="false">Design secure systems</button><button data-interest="research" aria-pressed="false">Research new defenses</button>
+    </div>
+    <div class="interest-result" aria-live="polite"><h3 id="interest-title">Security analyst</h3><p id="interest-description">Investigate security incidents and identify weaknesses in systems and networks.</p><div id="interest-courses" class="related"></div><button class="text-link" id="add-interest">Add suggested electives to planner</button></div>
+    <p class="muted light">Illustrative career directions, not official specializations or employment outcomes.</p>
+  </div>
+</section>
+<section class="outcomes section-wrap" id="outcomes">
+  <div class="section-label">Career outcomes &amp; connections</div>
+  <div class="heading-row"><h2>Where could you work?</h2><p>Explore the organizations WashU identifies as hiring CSE graduates and its broader engineering recruiting connections.</p></div>
+  <div class="employer-feature">
+    <div class="employer-intro"><h3>Employers of McKelvey CSE graduates</h3><p>WashU names these employers for its computer science and engineering graduates.</p><a class="text-link" href="https://cse.washu.edu/academics/graduate/MS-in-Artificial-Intelligence.html">Source: CSE graduate program information</a></div>
+    <div class="employer-names" aria-label="Example CSE graduate employers"><div>Boeing <small>Aerospace &amp; defense</small></div><div>Amazon <small>Technology &amp; cloud</small></div><div>Mastercard <small>Financial technology</small></div><div>Meta <small>Technology</small></div></div>
+  </div>
+  <div class="industry-list"><div><h3>Broader industry connections</h3><p>McKelvey highlights recruiting pipelines, sponsored projects, research, and industry partnerships through Industry Connect.</p></div><ul><li>Google</li><li>Microsoft</li><li>Apple</li><li>Lockheed Martin</li><li>Deloitte</li><li>Accenture</li></ul></div>
+  <p class="source-note">These are CSE-wide employer examples and schoolwide industry connections, not a verified list of placements for the MS in Cybersecurity Engineering. Program-specific hiring rates, salary outcomes and employer counts were not located in WashU's published program materials. <a href="https://cse.washu.edu/academics/graduate/">View industry connections</a> · <a href="https://careers.washu.edu/channels/career-outcomes/">View WashU career outcomes</a></p>
+  <!-- Placeholder for verified MS Cybersecurity Engineering job-placement data; do not publish invented numbers. -->
+  <div class="salary-panel"><div class="section-label">U.S. labor market</div><h3>What do security-related careers pay?</h3><p>National median annual wages for selected occupations, May 2025.</p>
+    <div class="salary-rows">
+      <div class="salary-row"><div><a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm">Information security analyst</a><strong>$129,180</strong></div><div class="salary-track"><span style="width:86.12%"></span></div></div>
+      <div class="salary-row"><div><a href="https://www.bls.gov/ooh/computer-and-information-technology/computer-network-architects.htm">Computer network architect</a><strong>$134,050</strong></div><div class="salary-track"><span style="width:89.37%"></span></div></div>
+      <div class="salary-row"><div><a href="https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm">Computer &amp; information research scientist</a><strong>$140,300</strong></div><div class="salary-track"><span style="width:93.53%"></span></div></div>
+    </div><div class="salary-axis"><span>$0</span><span>$75k</span><span>$150k</span></div>
+    <p class="source-note">Source: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook. Median pay includes experienced workers and is not WashU graduate pay or a guaranteed starting salary. Some roles require additional experience.</p>
+  </div>
+  <div class="career-service"><div><h3>Get career support before graduation.</h3><p>Access career coaching, employer events, internships, and alumni connections through WashU’s Center for Career Engagement.</p></div><div class="link-group"><a href="https://careers.washu.edu/resources/handshake/">Handshake: jobs, internships &amp; events</a><a href="https://graduateprofessionals.washu.edu/career-development/">Graduate career coaching</a><a href="https://engineering.washu.edu/offices-services/student-services/graduate-student-services/mentor-collective.html">Alumni Mentor Collective</a></div></div>
+</section>
+<section class="funding section-wrap" id="funding">
+  <div class="section-label">Tuition &amp; financial support</div><div class="heading-row"><h2>Plan your investment.</h2><p>See published rates and explore funding opportunities before deciding how to pursue graduate study.</p></div>
+  <div class="funding-grid">
+    <div class="tuition"><div class="section-label">2026–2027 McKelvey tuition</div><div class="tuition-main"><strong>$34,595</strong><span>per full-time semester (9–21 units)</span></div><div class="tuition-second"><strong>$2,450</strong><span>per unit for part-time master's students (8 or fewer units)</span></div>
+      <label for="tuition-units">Estimate tuition for one semester</label><div class="range-line"><input id="tuition-units" type="range" min="1" max="24" value="9"><output id="tuition-unit-label" for="tuition-units">9 units</output></div>
+      <div class="tuition-result"><span id="tuition-mode">Full-time tuition</span><strong id="tuition-estimate" aria-live="polite">$34,595</strong></div>
+      <p class="source-note">Illustrative tuition only using published 2026–27 rates; excludes fees, insurance, living expenses and aid. Rates can change. Registration restrictions may apply.</p><a class="text-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Full cost of attendance &amp; tuition policies</a>
+    </div>
+    <div class="funding-options"><h3>Ways to fund graduate school</h3><p>Master's students are generally expected to support themselves. Competitive funding is available, but it is not guaranteed.</p>
+      <details open><summary>Merit scholarships</summary><p>McKelvey lists a Master's Excellence Scholarship of up to $16,000 for eligible 2027–28 coursework. No separate application is required for consideration.</p></details>
+      <details><summary>Research assistantships</summary><p>Eligible MS students may receive a competitive research assistantship with tuition remission, a health fee subsidy and compensation. Availability depends on faculty funding.</p></details>
+      <details><summary>Master's fellowships</summary><p>McKelvey offers competitive fellowships that may provide tuition support and compensation. Ask the department about available awards and openings.</p></details>
+      <a class="text-link" href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Explore official funding opportunities</a>
+    </div>
+  </div>
+</section>
+<section class="student-life section-wrap" id="student-life">
+  <div class="section-label">Life at WashU</div><div class="heading-row"><h2>Find your community.</h2><p>Graduate school is more than courses. Get to know the engineering community, practical research, and life in St. Louis.</p></div>
+  <div class="life-grid">
+    <article class="life-feature"><figure class="photo"><img loading="lazy" src="assets/research.jpg" alt="WashU engineering graduate research photograph"><figcaption>Graduate engineering research · WashU</figcaption></figure><div><h3>Research &amp; faculty connections</h3><p>Explore research and the possibility of working with faculty on your capstone or thesis.</p><a class="text-link" href="https://cse.washu.edu/academics/graduate/">Explore graduate CSE</a></div></article>
+    <article class="life-feature"><figure class="photo"><img loading="lazy" src="assets/stl.jpg" alt="Hot air balloon event in St. Louis"><figcaption>St. Louis · WashU Engineering photography</figcaption></figure><div><h3>Living in St. Louis</h3><p>Find off-campus apartment listings, neighborhood resources, transit and parking information before you move.</p><a class="text-link" href="https://graduateprofessionals.washu.edu/life-at-washu/housing-transportation/">Housing &amp; transportation</a></div></article>
+  </div>
+  <div class="organizations"><div><h3>Student organizations to explore</h3><p>Meet students with shared interests, build connections and take part in the wider engineering community.</p></div><ul><li>Bearshell — Cybersecurity Group</li><li>Association of Graduate Engineering Students</li><li>Women in Computer Science</li><li>National Society of Black Engineers</li><li>ColorSTACK</li><li>Hack WashU</li></ul><a class="text-link" href="https://mckelveyconnect.washu.edu/blog/2024/11/21/engaging-with-student-groups/">Engineering student groups</a></div>
+</section>
+<section class="admissions section-wrap" id="admissions">
+  <div class="section-label">Admissions</div><div class="heading-row"><h2>Prepare to apply.</h2><p>Review the academic preparation, deadlines and next steps before starting your application.</p></div>
+  <div class="admission-grid">
+    <div>
+      <div class="deadline-box">
+        <div class="term-selector" aria-label="Entry term"><button data-term="fall" aria-pressed="true">Fall entry</button><button data-term="spring" aria-pressed="false">Spring entry</button></div>
+        <small>Published application deadline</small><h3 id="deadline">March 1</h3><a class="text-link" href="https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html">Verify the deadline and application instructions</a>
+      </div>
+      <h3>Academic preparation</h3><p>Complete, place out of, or finish at the beginning of the program:</p>
+      <ul class="prereq"><li>CSE 1301 — Introduction to Computer Science</li><li>CSE 2407 — Data Structures and Algorithms</li></ul><p>Equivalent courses from other institutions may be accepted.</p>
+      <div class="application-materials"><h3>What you'll need to apply</h3><ul><li>Undergraduate degree by program start and transcripts</li><li>Three recommendation letters for full-time applicants</li><li>Statement of purpose (1–2 pages) and résumé/CV</li><li>GRE optional for full-time master's applicants</li><li>English proficiency scores where required</li><li>$75 application fee; waivers for eligible applicants</li></ul><a class="text-link" href="https://engineering.washu.edu/academics/graduate-admissions/application-checklist.html">Official application checklist</a></div>
+      <div class="link-group"><a href="https://engineering.washu.edu/academics/graduate-admissions/tuition-financial-assistance/index.html">Tuition &amp; financial assistance</a><a href="https://engineering.washu.edu/offices-services/student-services/graduate-student-services/FAQs.html">Master's student FAQ</a><a href="https://gradadmit.wustl.edu/">Start your graduate application</a></div>
+    </div>
+    <div class="checklist">
+      <div class="section-label">Personal preparation checklist</div><h3>Ready for your next step?</h3>
+      <div class="check-progress"><span id="check-count">0 of 5 complete</span><progress id="check-progress" max="5" value="0"></progress></div>
+      <label><input type="checkbox" data-check="0"><span>Check prerequisite courses</span></label>
+      <label><input type="checkbox" data-check="1"><span>Confirm the deadline for my entry term</span></label>
+      <label><input type="checkbox" data-check="2"><span>Review the official application instructions</span></label>
+      <label><input type="checkbox" data-check="3"><span>Explore tuition and funding</span></label>
+      <label><input type="checkbox" data-check="4"><span>Prepare questions for the graduate program staff</span></label>
+      <p class="muted">Your progress is saved on this device. This is not the official application checklist.</p>
+      <a class="solid" href="https://gradadmit.wustl.edu/">Go to application portal</a>
+    </div>
+  </div>
+  <div class="washu-path"><div><div class="section-label">Already at WashU?</div><h3>Explore the bachelor's/master's pathway.</h3><p>Current WashU undergraduates can apply in their final undergraduate year. McKelvey describes a preferred cumulative GPA of 3.0 for applicable WashU coursework and a possible master's path with as little as one additional year. Ask the department to confirm eligibility and program planning.</p></div><a class="solid" href="https://engineering.washu.edu/academics/graduate-admissions/bachelors-masters.html">View BS/MS information</a></div>
+  <div class="common-questions"><h3>Frequently asked questions</h3><div><details><summary>Is the GRE required?</summary><p>McKelvey lists the GRE as optional for full-time master's programs. Check current application instructions before applying.</p></details><details><summary>Does WashU offer graduate funding?</summary><p>Competitive scholarships, fellowships and research assistantships may be available. See the tuition and funding section for current official links.</p></details><details><summary>Can I get help finding internships?</summary><p>Graduate students can use the Center for Career Engagement, Handshake, alumni mentorship and school industry resources.</p></details><details><summary>How do I learn more before applying?</summary><p><a href="https://gradadmit.wustl.edu/register/Web-Inquiry?utm_campaign=Fall2026&amp;utm_term=CSE&amp;utm_source=MS_Cybersecurity">Request official program information</a> or attend a graduate information session. <a href="https://cse.washu.edu/academics/graduate/">See upcoming sessions.</a></p></details></div></div>
+</section>
+<section class="campus section-wrap" id="contact">
+  <figure class="photo"><img src="assets/mckelvey.jpg" loading="lazy" alt="McKelvey Hall with Collegiate Gothic architecture and glass exterior"><figcaption>James M. McKelvey, Sr. Hall · Danforth Campus</figcaption></figure>
+  <div><div class="section-label">Find us in St. Louis</div><h2>Start a conversation.</h2><p>McKelvey Hall is home to the Department of Computer Science &amp; Engineering.</p>
+    <div class="contact"><h3>Jonathan Shidal</h3><span>Master's Program Director · Lopata Hall 204A</span><a href="mailto:shidalj@wustl.edu">shidalj@wustl.edu</a></div>
+    <div class="contact"><h3>Cleopatra Benos</h3><span>Graduate Program Coordinator · McKelvey Hall 1010</span><a href="mailto:benos@wustl.edu">benos@wustl.edu</a><a href="tel:+13149356132">314-935-6132</a></div>
+  </div>
+</section>
+<div class="next-step"><div><h2>Ready to explore graduate study?</h2><p>Get details directly from WashU or begin your application.</p></div><div><a class="solid" href="https://gradadmit.wustl.edu/">Apply now</a><a class="ghost" href="https://gradadmit.wustl.edu/register/Web-Inquiry?utm_campaign=Fall2026&amp;utm_term=CSE&amp;utm_source=MS_Cybersecurity">Request information</a></div></div>
+</main>
+<footer><div><img src="assets/mckelvey-logo.png" alt="WashU McKelvey Engineering"><p>McKelvey School of Engineering<br>Department of Computer Science &amp; Engineering</p></div><div><a href="https://cse.washu.edu/academics/graduate/MS-in-Cybersecurity-Engineering.html">Original program page</a><a href="https://engineering.washu.edu/about/facilities/McKelvey-Hall.html">McKelvey Hall</a><a href="https://engineering.washu.edu/">School website</a><p>Unofficial student redesign for CSE 2004. Program facts and photographs from WashU. Verify requirements with the department.</p></div></footer>
+</body></html>
