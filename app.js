@@ -20,3 +20,24 @@ const anchors=[...document.querySelectorAll(".section-nav a")];function onScroll
 const tuitionUnits=document.querySelector("#tuition-units");
 function updateTuition(){const units=Number(tuitionUnits.value);const amount=units<=8?2450*units:34595+Math.max(0,units-21)*2883;document.querySelector("#tuition-unit-label").textContent=units+" unit"+(units===1?"":"s");document.querySelector("#tuition-mode").textContent=units<=8?"Part-time tuition":"Full-time tuition";document.querySelector("#tuition-estimate").textContent=amount.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0})}
 tuitionUnits.addEventListener("input",updateTuition);updateTuition();
+// Campus gallery: real university photographs and captions.
+const campusViews=[
+{image:"assets/brookings.jpg",alt:"Historic Brookings Hall on the Danforth Campus at sunset",caption:"Brookings Hall · Danforth Campus",title:"A campus built for discovery.",text:"The Danforth Campus brings together disciplines, research, and a university community in St. Louis."},
+{image:"assets/mckelvey.jpg",alt:"McKelvey Hall's glass and stone exterior",caption:"James M. McKelvey, Sr. Hall",title:"Your computing community.",text:"McKelvey Hall is home to Computer Science & Engineering. Explore the spaces where computing students work and learn."},
+{image:"assets/jubel.jpg",alt:"Jubel Hall, illuminated at twilight on the engineering campus",caption:"Jubel Hall · Engineering campus",title:"Engineering at every scale.",text:"The East End connects engineering disciplines across classrooms, labs and collaborative facilities."}
+];
+const campusPreloads=campusViews.map(item=>{const img=new Image();img.src=item.image;return img});
+let campusIndex=0;
+function showCampus(){const item=campusViews[campusIndex];const img=document.querySelector("#campus-gallery-image");img.src=item.image;img.alt=item.alt;document.querySelector("#campus-gallery-caption").textContent=item.caption;document.querySelector("#campus-gallery-title").textContent=item.title;document.querySelector("#campus-gallery-text").textContent=item.text;document.querySelector("#campus-gallery-count").textContent=(campusIndex+1)+" of "+campusViews.length}
+document.querySelector("#campus-prev").addEventListener("click",()=>{campusIndex=(campusIndex-1+campusViews.length)%campusViews.length;showCampus()});
+document.querySelector("#campus-next").addEventListener("click",()=>{campusIndex=(campusIndex+1)%campusViews.length;showCampus()});
+// Synchronize the visual degree progress with selectable electives.
+function updateRing(){const units=12+selected.size*3,pct=Math.round(units/30*100);document.querySelector("#plan-ring").style.setProperty("--progress",pct+"%");document.querySelector("#plan-ring").setAttribute("aria-label",units+" of 30 planned units");document.querySelector("#plan-percent").textContent=pct+"%"}
+updateRing();
+const ringObserver=new MutationObserver(updateRing);ringObserver.observe(document.querySelector("#credit-total"),{childList:true,subtree:true});
+if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ const elements=document.querySelectorAll(".heading-row,.employer-feature,.salary-panel,.funding-grid,.life-grid,.campus figure,.career-service");
+ document.body.classList.add("reveal-ready");
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:0.02});
+ elements.forEach(el=>{el.classList.add("reveal-item");observer.observe(el)});
+}
